@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Markdown → HTML Converter</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="header-inner">
+        <span class="logo-mark">MD</span>
+        <div>
+          <h1 class="site-title">Markdown Converter</h1>
+          <p class="site-sub">Type markdown on the left. See HTML on the right.</p>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <div class="pane pane--input">
+        <div class="pane-header">
+          <span class="pane-label">Markdown Input</span>
+          <button id="clear-btn" title="Clear input">✕ Clear</button>
+        </div>
+        <textarea
+          id="markdown-input"
+          spellcheck="false"
+          placeholder="# Hello World&#10;&#10;Type some **markdown** here and watch it convert!"
+        ></textarea>
+      </div>
+
+      <div class="divider">
+        <div class="divider-arrow">⇄</div>
+      </div>
+
+      <div class="pane pane--output">
+        <div class="pane-header">
+          <span class="pane-label">HTML Output</span>
+          <button id="copy-btn" title="Copy HTML">⎘ Copy</button>
+        </div>
+        <pre id="html-output"><code></code></pre>
+      </div>
+    </main>
+
+    <section class="preview-section">
+      <div class="preview-header">
+        <span class="pane-label">Live Preview</span>
+      </div>
+      <div id="preview"></div>
+    </section>
+
+    <section class="cheatsheet">
+      <h2 class="sheet-title">Quick Reference</h2>
+      <div class="sheet-grid">
+        <div class="sheet-item"><code># Heading 1</code><span>→ &lt;h1&gt;</span></div>
+        <div class="sheet-item"><code>## Heading 2</code><span>→ &lt;h2&gt;</span></div>
+        <div class="sheet-item"><code>### Heading 3</code><span>→ &lt;h3&gt;</span></div>
+        <div class="sheet-item"><code>**bold**</code><span>→ &lt;strong&gt;</span></div>
+        <div class="sheet-item"><code>*italic*</code><span>→ &lt;em&gt;</span></div>
+        <div class="sheet-item"><code>![alt](src)</code><span>→ &lt;img&gt;</span></div>
+        <div class="sheet-item"><code>[text](url)</code><span>→ &lt;a&gt;</span></div>
+        <div class="sheet-item"><code>&gt; quote</code><span>→ &lt;blockquote&gt;</span></div>
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
